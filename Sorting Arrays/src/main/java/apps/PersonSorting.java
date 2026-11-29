@@ -20,14 +20,17 @@ public class PersonSorting {
 
         for (int i = 0; i < people.length; i++) {
 
-            System.out.print("Enter name: ");
-            String name = input.nextLine();
+            System.out.print("Enter first name: ");
+            String firstName = input.nextLine();
+
+            System.out.print("Enter last name: ");
+            String lastName = input.nextLine();
 
             System.out.print("Enter age: ");
             int age = input.nextInt();
             input.nextLine();
 
-            people[i] = new Person(name, age);
+            people[i] = new Person(lastName, firstName, age);
         }
 
         System.out.println("\nOriginal Array:");
@@ -42,8 +45,9 @@ public class PersonSorting {
         System.out.println("\nSorted Array:");
         System.out.println(Arrays.toString(people));
 
-        System.out.println("Time taken: " +
-                (endTime - startTime) + " nanoseconds");
+        System.out.println("Time taken: "
+                + (endTime - startTime)
+                + " nanoseconds");
 
         input.close();
     }
